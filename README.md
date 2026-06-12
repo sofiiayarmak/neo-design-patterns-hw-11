@@ -23,6 +23,11 @@ system_error: TimestampParser → LevelValidator → MessageTrimmer
    npx ts-node src/main.ts
 
 Результати з'являться у директорії `output/`.
+Приклад:
+[INFO] Завантажено записів: 9
+[INFO] Успішно оброблено: 4
+[WARN] Відхилено з помилками: 5
+[INFO] Звіт збережено у директорії output/
 
 5. Як додати новий тип запису
    Модель — додати новий інтерфейс у `src/models/DataRecord.ts` і включити його у union-тип `DataRecord`.
